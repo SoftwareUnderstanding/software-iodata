@@ -4,12 +4,12 @@ Schema.org profile for specifying software input/output data possibilities, used
 
 **Authors**: Maarten van Gompel and Daniel Garijo
 
-**Profile available at**: [https://w3id.org/software-iodata](https://w3id.org/software-iodata)
+**Profile available at**: [https://w3id.org/software-iodata/2.0.0](https://w3id.org/software-iodata/2.0.0)
 
 **Supported serializations**: JSON-LD (`application/ld+json`), Turtle (`text/turtle`) and HTML. See the code snippet below for an example on how to retrieve the profile in Turtle with a `curl` command:
 
 ```
-curl -sH "accept:text/turtle" -L https://w3id.org/software-iodata
+curl -sH "accept:text/turtle" -L https://w3id.org/software-iodata/2.0.0
 ```
 
 ## Introduction
@@ -76,10 +76,10 @@ The example below describes software metadata for a fictitious speech recognitio
 ```json
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/releases/13.0/schemaorgcontext.jsonld",
-        "https://w3id.org/software-types",
-        "https://w3id.org/software-iodata"
+        "https://w3id.org/codemeta/4.0",
+        "https://schema.org/version/latest/schemaorg-current-https.jsonld",
+        "https://w3id.org/software-types/2.0.0",
+        "https://w3id.org/software-iodata/2.0.0"
     ],
     "@type": "SoftwareSourceCode",
     "name": "MySpeechRecognizer",
