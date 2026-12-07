@@ -65,7 +65,7 @@ We recommend use of the following schema.org subclasses of `CreativeWork` as obj
     * [VideoObject](https://schema.org/VideoObject)
     * [ImageObject](https://schema.org/ImageObject)
     * [3DModel](https://schema.org/3DModel)
-* [DigititalDocument](https://schema.org/DigitalDocument)
+* [DigitalDocument](https://schema.org/DigitalDocument)
     * [TextDigitalDocument](https://schema.org/TextDigitalDocument)
     * [PresentationDigitalDocument](https://schema.org/PresentationDigitalDocument)
     * [SpreadsheetDigitalDocument](https://schema.org/SpreadsheetDigitalDocument)
@@ -77,7 +77,6 @@ The example below describes software metadata for a fictitious speech recognitio
 {
     "@context": [
         "https://w3id.org/codemeta/4.0",
-        "https://schema.org/version/latest/schemaorg-current-https.jsonld",
         "https://w3id.org/software-types/2.0.0",
         "https://w3id.org/software-iodata/2.0.0"
     ],
